@@ -1,0 +1,5 @@
+<device>
+    <host>10.40.0.1</host>
+    <role>core</role>
+    <platform>iosxe</platform>
+</device>
