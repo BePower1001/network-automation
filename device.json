@@ -1,0 +1,5 @@
+{
+  "host": "10.40.0.1",
+  "role": "core",
+  "platform": "iosxe"
+}
